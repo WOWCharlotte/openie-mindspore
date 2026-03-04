@@ -1,0 +1,3910 @@
+{
+  "总记录数": 211,
+  "问题汇总": {
+    "缺少必要列": 0,
+    "空值记录": 0,
+    "格式问题记录": 512,
+    "过长记录": 35,
+    "重复记录": 0
+  },
+  "tokens统计": {
+    "instruction": {
+      "max": 687,
+      "min": 134,
+      "avg": 268.957345971564,
+      "total": 56750
+    },
+    "input": {
+      "max": 520,
+      "min": 104,
+      "avg": 273.7251184834123,
+      "total": 57756
+    },
+    "output": {
+      "max": 592,
+      "min": 15,
+      "avg": 206.521327014218,
+      "total": 43576
+    },
+    "combined": {
+      "max": 1731,
+      "min": 334,
+      "avg": 749.2037914691944,
+      "total": 158082
+    }
+  },
+  "详细问题": {
+    "missing_columns": [],
+    "empty_values": {},
+    "invalid_format": [
+      {
+        "index": 0,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 0,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国强制性产品认证，是中国政府为保护消费者人身安全和国家安全、加强产品质量管理而实施的一种产品合格评定制度\",\n    \"label\": ..."
+      },
+      {
+        "index": 1,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Education(BaseModel):..."
+      },
+      {
+        "index": 1,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "A股，即人民币普通股票（英文名：A-shares），是由中国境内公司发行、供境内机构、组织或个人以人民币认购和交易的普通股。自2013年4月1日起，境内、港、澳、台居民均可开立A股账户参与投资。A股采..."
+      },
+      {
+        "index": 1,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"A股是中国境内公司发行、供境内机构、组织或个人以人民币认购和交易的普通股，采用T+1交割制度，实行涨跌幅限制，是中国资本市场的重要组成部分..."
+      },
+      {
+        "index": 2,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 2,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"Books\": []\n}\n```"
+      },
+      {
+        "index": 3,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 3,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "Java是一种由Oracle公司维护的面向对象编程语言，自1995年5月正式推出以来，已成为互联网和软件开发领域的重要工具。它既继承了C++语言的强大功能特性，又通过摒弃多继承和指针等复杂概念，实现了..."
+      },
+      {
+        "index": 3,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种由Oracle公司维护的面向对象编程语言，自1995年5月正式推出以来，已成为互联网和软件开发领域的重要工具\",\n    \"label..."
+      },
+      {
+        "index": 4,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 4,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "MVC框架（全称Model View Controller）是一种经典的软件构件模式，其核心思想是将应用程序分为模型（Model）、视图（View）和控制器（Controller）三个组成部分。该架构..."
+      },
+      {
+        "index": 4,
+        "column": "output",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "[\n  {\n    \"describe\": \"MVC框架是一种经典的软件构件模式，核心思想是将应用程序分为模型、视图和控制器三个组成部分，通过业务逻辑、数据管理和界面显示的分离设计，实现代码的高组织性..."
+      },
+      {
+        "index": 5,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 5,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "PHP（外文全称：PHP: Hypertext Preprocessor，中文名：超文本预处理器）是一种由Rasmus Lerdorf设计的通用开源脚本语言。该语言支持面向对象和命令式编程范型，具有跨..."
+      },
+      {
+        "index": 5,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"通用开源脚本语言，支持面向对象和命令式编程范型，具有跨平台特性，可运行于Windows、Linux及Mac操作系统\",\n    \"labe..."
+      },
+      {
+        "index": 6,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 6,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "UBB代码（中文名：终极公告板，外文名：Ultimate Bulletin Board，外语缩写：UBB）是HTML（标准通用标记语言下的一个应用）的一种变体，最初由国外BBS程序“Ultimate ..."
+      },
+      {
+        "index": 6,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"UBB代码是HTML的一种变体，最初由国外BBS程序'Ultimate Bulletin Board'采用的特殊标签系统，通过简化标记语法..."
+      },
+      {
+        "index": 7,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 7,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "Zip是一种广泛使用的文件压缩格式，其正式名称为Deflate（真空），由美国计算机科学家菲利普·卡兹（Phil Katz）于1989年1月正式发布。该格式通过特定算法对文件数据进行压缩处理，有效减小..."
+      },
+      {
+        "index": 7,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"Zip是一种广泛使用的文件压缩格式，通过特定算法对文件数据进行压缩处理，有效减小存储空间占用并提升传输效率，适用于电脑和手机等多种操作系统，是跨平台的..."
+      },
+      {
+        "index": 8,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Company(BaseModel):\n ..."
+      },
+      {
+        "index": 8,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 9,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 9,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"英文单词“demonstration”的缩写形式，其含义通常指“原型”或“样品”。该术语常见于科技、音乐和产品开发等领域，用于指代未正式发..."
+      },
+      {
+        "index": 10,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 10,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"通过个人动手实践的方式完成创作或维修任务，强调自主性与创造性，被界定为一门具有实践价值的学科领域\",\n    \"label\": \"disc..."
+      },
+      {
+        "index": 11,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 11,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种常见的图片格式，支持最高100:1的压缩比率，能够有效减小图像文件体积，同时保持较好的视觉质量。采用24位色素深度，可呈现约1677万..."
+      },
+      {
+        "index": 12,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 12,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "“真命天子”（英文：mr.right），直译意为“对先生”，是中文语境中常用来形容理想伴侣的浪漫概念，对应西方文化中的“白马王子”或“如意郎君”。这一词汇融合了东方对命运缘分的诗意想象与西方语言形式，..."
+      },
+      {
+        "index": 12,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中文语境中常用来形容理想伴侣的浪漫概念，对应西方文化中的'白马王子'或'如意郎君'，融合了东方对命运缘分的诗意想象与西方语言形式，成为跨文..."
+      },
+      {
+        "index": 13,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Entertainmentterminol..."
+      },
+      {
+        "index": 13,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"影视作品中的原始声音素材，包括背景音乐、主题曲、插曲以及相关音效等内容，由制片商发行，常见介质有CD、磁带和SACD等\",\n    \"la..."
+      },
+      {
+        "index": 14,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Animation(BaseModel):..."
+      },
+      {
+        "index": 14,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "原创动画录影带（Original Video Animation，简称OVA）是一种通过VHS录影带形式发行的动画作品类型。其名称\"OVA\"为英文首字母缩写，中文全称为\"原创动画录影带\"。这种形式区别..."
+      },
+      {
+        "index": 14,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"原创动画录影带（Original Video Animation，简称OVA）是一种通过VHS录影带形式发行的动画作品类型，区别于电视动画..."
+      },
+      {
+        "index": 15,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technologyproducts(Ba..."
+      },
+      {
+        "index": 15,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "PSP，全称PlayStation Portable（プレイステーションポータブル），是日本索尼公司旗下索尼电脑娱乐（SCE）开发的革命性掌上游戏机系列。这款多功能设备于2004年12月12日正式发售..."
+      },
+      {
+        "index": 15,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"日本索尼公司旗下索尼电脑娱乐（SCE）开发的革命性掌上游戏机系列，具备游戏娱乐功能，还整合了音乐播放、视频观看和网络浏览等多媒体特性，采用..."
+      },
+      {
+        "index": 16,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 16,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"discipline\": [\n    {\n      \"describe\": \"质量管理学科的重要实践，通过强制性的许可认证机制，有效保障了食品生产活动的安全性与合规性\",\n..."
+      },
+      {
+        "index": 17,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Game(BaseModel):\n    ..."
+      },
+      {
+        "index": 17,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "Rush战术是一种广泛应用于游戏领域的快速进攻策略，其核心思想是“早而快”——即在游戏早期阶段迅速集结军队并发起强力攻击。该战术的中文名直译为“要快”，外文名称为“Rush”，属于典型的军队作战模式。..."
+      },
+      {
+        "index": 17,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "{\n  \"describe\": \"Rush战术是一种广泛应用于游戏领域的快速进攻策略，其核心思想是“早而快”——即在游戏早期阶段迅速集结军队并发起强力攻击。通过抢占先机压制对手资源发展和防御部署，Ru..."
+      },
+      {
+        "index": 18,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 18,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"经颈静脉肝内门体静脉支架分流术这一临床技术，通过血管介入治疗方式有效降低门静脉压力\",\n    \"label\": \"Medical\",\n ..."
+      },
+      {
+        "index": 19,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 19,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 20,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 20,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 21,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class History(BaseModel):\n ..."
+      },
+      {
+        "index": 21,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"北魏孝文帝太和十年（486年）由大臣李冲制定的一项重要历史制度，核心在于通过基层组织的重构，打破豪族对佃客的荫附关系，从而强化皇权对地方的..."
+      },
+      {
+        "index": 22,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 22,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"在佛教文化中特指那些持戒严格、精研佛学的高僧，源自《释氏要览》，体现了对僧侣修行与学识的崇高敬意。在汉语语境中，也被用作方言中对家中长辈的..."
+      },
+      {
+        "index": 23,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 23,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"佛学的重要概念，指平等无差异的至高真理，强调超越分别心的境界\",\n    \"cn_name\": \"不二法门\",\n    \"en_name\"..."
+      },
+      {
+        "index": 24,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 24,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"汉语成语，形容人对某事持中立或模糊态度，既不肯定也不否定\",\n    \"cn_name\": \"不置可否\",\n    \"en_name\": ..."
+      },
+      {
+        "index": 25,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Sports(BaseModel):\n  ..."
+      },
+      {
+        "index": 25,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "世界波（英文名：Wave of the world）是足球领域中对精彩进球的概括性术语，常用于形容那些技术含量极高、观赏性极强的进球瞬间。这一标签属于体育项目范畴，其字面含义融合了“世界级”的卓越品质..."
+      },
+      {
+        "index": 25,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"足球领域中对精彩进球的概括性术语，常用于形容那些技术含量极高、观赏性极强的进球瞬间，体现球员的个人能力，成为比赛中最具感染力的高光时刻之一..."
+      },
+      {
+        "index": 26,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 26,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"调整征税机关与自然人之间在个人所得税征纳与管理过程中所发生的社会关系的法律规范总称\",\n    \"label\": \"discipline\"..."
+      },
+      {
+        "index": 27,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class History(BaseModel):\n ..."
+      },
+      {
+        "index": 27,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"一个源自中国历史的经典成语，原意指屹立在黄河激流中的砥柱山，现比喻那些在动荡艰难环境中能像支柱一样..."
+      },
+      {
+        "index": 28,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 28,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"当用户使用文本编辑器或其他软件打开文件时，由于系统或软件缺乏对特定字符编码的支持，导致部分或全部字符无法正常显示、呈现为混乱符号的现象\",..."
+      },
+      {
+        "index": 29,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 29,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国战国时期出自《孟子·梁惠王上》的经典典故，比喻自己跟别人有同样的缺点或错误，只是程度上轻一些，却讥笑别人\",\n    \"cn_name..."
+      },
+      {
+        "index": 30,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class History(BaseModel):\n ..."
+      },
+      {
+        "index": 30,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "五大夫松位于中国山东省泰安市，坐落在泰山景区的云步桥北侧五松亭旁，是一处承载着悠久历史的文化景观。作为泰山的重要组成部分，这里无需单独购买门票，费用已包含在景区通票内。建议游客安排1小时左右的时间游览..."
+      },
+      {
+        "index": 30,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"五大夫松位于中国山东省泰安市，坐落在泰山景区的云步桥北侧五松亭旁，是一处承载着悠久历史的文化景观。作为泰山的重要组成部分，这里无需单独购买门票，费用已..."
+      },
+      {
+        "index": 31,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 31,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "亚健康（英文名称：subhealthy），又称次健康、第三状态、中间状态等，是我国常见的一种生理和心理状态。其主要症状包括记忆力下降、注意力不集中、思维缓慢、反应迟钝以及不良情绪等，多需前往内科就诊。..."
+      },
+      {
+        "index": 31,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"亚健康是我国常见的一种生理和心理状态，主要症状包括记忆力下降、注意力不集中、思维缓慢、反应迟钝以及不良情绪等，多需前往内科就诊，无传染性，..."
+      },
+      {
+        "index": 32,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 32,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"人脉，中文拼音为renmai，又称人际关系或人际网络，是交际学中的重要概念，其本质是一种平等的交换关系。它指的是经由人际关系互动而形成的人际脉络，深刻..."
+      },
+      {
+        "index": 33,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 33,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"形容人能够像流水般自然而迅速地接受他人提出的正确意见和善意规劝\",\n      \"cn_name\"..."
+      },
+      {
+        "index": 34,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 34,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"利用猎艳心理设计圈套、骗取钱财的欺诈行为\",\n  \"label\": \"Live\",\n  \"cn_name\": \"仙人跳\",\n  \"en_name\": ..."
+      },
+      {
+        "index": 35,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 35,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"程序员通过开发工具所支持的语言编写出的源文件，作为计算机技术的核心组成部分，是一套由字符、符号或信..."
+      },
+      {
+        "index": 36,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 36,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一类用于代替名词、动词、形容词、数量词或副词的词类，核心功能是替代人或事物的名称，避免语言重复，提升表达效率\",\n    \"label\":..."
+      },
+      {
+        "index": 37,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Location(BaseModel):\n..."
+      },
+      {
+        "index": 37,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"位于巴西、巴拉圭和阿根廷三国交界处，坐落在巴拉那河与伊瓜苏河汇合的地理要冲\",\n    \"label\": \"Location\",\n    ..."
+      },
+      {
+        "index": 38,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 38,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "会计是一种以货币为主要计量单位的经济管理工作，它运用专门的方法对单位经济活动进行核算和监督。根据发展历程可分为古代、近代和现代三个阶段，按体系可分为中式和西式两种主要分类，同时根据职能特点又分为管理会..."
+      },
+      {
+        "index": 38,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"会计是一种以货币为主要计量单位的经济管理工作，它运用专门的方法对单位经济活动进行核算和监督。根据发..."
+      },
+      {
+        "index": 39,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Location(BaseModel):\n..."
+      },
+      {
+        "index": 39,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"佛陀的诞生地\",\n    \"label\": \"Location\",\n    \"cn_name\": \"蓝毗尼\",\n    \"en_name\"..."
+      },
+      {
+        "index": 40,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 40,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"信息化是一项以现代通信、网络和数据库技术为基础，通过培养和发展以计算机为主的智能化工具为代表的新生产力，并使之造福于社会的历史过程。其概念最早起源于2..."
+      },
+      {
+        "index": 41,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Language(BaseModel):\n..."
+      },
+      {
+        "index": 41,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"先行词是语言学中的一个重要概念，特指被定语从句所修饰的名词或代词。作为句子中的核心成分，先行词通过..."
+      },
+      {
+        "index": 42,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 42,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种关于光源亮度分布的三维表现形式，其本质是描述灯光亮度分布状况的工具。该技术通常将数据存储于IES文件当中，通过精确记录光源的空间亮度信..."
+      },
+      {
+        "index": 43,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 43,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "免费域名，顾名思义，是指无需支付费用即可注册和使用的域名类型。它通常由投资商提供，形式多为免费的二级域名（如“XXX.example.com”）或顶级域名（如“XXX.free”）。用户可以通过注册这..."
+      },
+      {
+        "index": 43,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"无需支付费用即可注册和使用的域名类型，通常由投资商提供，形式多为免费的二级域名或顶级域名，用户可以通过注册这类域名实现域名解析、转发等网络..."
+      },
+      {
+        "index": 44,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Religion(BaseModel):\n..."
+      },
+      {
+        "index": 44,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"通过静坐冥想进入身心高度专注、寂静不动的禅定状态，帮助修行者摒弃杂念，达到内心澄明与精神统一的境界\",\n    \"label\": \"Rel..."
+      },
+      {
+        "index": 45,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 45,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"人体内分泌系统中激素分泌水平异常，导致代谢和生理功能紊乱的现象\",\n    \"label\": \"Medical\",\n    \"cn_nam..."
+      },
+      {
+        "index": 46,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 46,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"赞美女子的肌肤光洁如玉、形体高洁脱俗的成语\",\n    \"cn_name\": \"冰肌玉骨\",\n    \"en_name\": \"\",\n   ..."
+      },
+      {
+        "index": 47,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Economy(BaseModel):\n ..."
+      },
+      {
+        "index": 47,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"企业所有者可自由支配的资产，在会计领域也称为所有者权益或权益资本，反映了企业总资产扣除负债后的净价..."
+      },
+      {
+        "index": 48,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 48,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "净资产报酬率，又称所有者权益报酬率，是衡量企业资产盈利能力的重要财务指标。它通过计算企业在一定时期内获得的息税前利润总额与净资产平均总额的比率（表达式为：息税前利润总额/净资产平均总额×100%），来..."
+      },
+      {
+        "index": 48,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"衡量企业资产盈利能力的重要财务指标，反映企业总资产获取收益的综合能力，用于评估资本利用效率和经营绩效\",\n    \"label\": \"di..."
+      },
+      {
+        "index": 49,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class sport(BaseModel):#1\n ..."
+      },
+      {
+        "index": 49,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"在竞争中脱颖而出，形象地描述了参赛者或队伍在选拔或小组赛中成功晋级下一阶段的过程\",\n    \"label\": \"sport\",\n    ..."
+      },
+      {
+        "index": 50,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 50,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"用于衡量BT文件种子健康度的重要指标，表示特定文件内容在网络中的分布情况与完整性，被归类于文化领域的数字资源共享范畴\",\n    \"lab..."
+      },
+      {
+        "index": 51,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Language(BaseModel):\n..."
+      },
+      {
+        "index": 51,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"副词（英语：adverb，缩写为adv.）是英语词性中的重要类别，其汉语拼音为fùcí。作为一种修饰性词汇，副词在句子中承担着描述行为或状..."
+      },
+      {
+        "index": 52,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Sports(BaseModel):\n  ..."
+      },
+      {
+        "index": 52,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"将双腿沿水平方向最大限度地分开的动作，是体操基础训练项目之一，要求运动员具备较高的柔韧性和肌肉控制..."
+      },
+      {
+        "index": 53,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class History(BaseModel):\n ..."
+      },
+      {
+        "index": 53,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "十字军（The Crusaders）是一支由天主教士兵组成的军队，因其士兵均佩有十字标志而得名。这支军队在历史上因参与十字军东征而闻名，自11世纪起共发动了八次大规模东征事件。十字军的行动由天主教领袖..."
+      },
+      {
+        "index": 53,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"一支由天主教士兵组成的军队，因其士兵均佩有十字标志而得名，在历史上因参与十字军东征而闻名，自11世..."
+      },
+      {
+        "index": 54,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Officialdocument(Base..."
+      },
+      {
+        "index": 54,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"在货币市场中特指为判断远期或期货价格而向即期价格中添加的点数，主要用于公文及专业金融语境中，描述期货价格高于即期价格的市场现象，是衍生品定..."
+      },
+      {
+        "index": 55,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class ChineseBrand(BaseMode..."
+      },
+      {
+        "index": 55,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"全球知名电脑品牌，第一大主板生产商和第三大显卡生产商，领先的3C解决方案提供商\",\n    \"label\": \"ChineseBrand\"..."
+      },
+      {
+        "index": 56,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Buddhism(BaseModel):\n..."
+      },
+      {
+        "index": 56,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"西方极乐世界的教主，本名无量寿佛，又称无量光佛、无边光佛、无碍光佛等，字号阿弥陀佛。其出生地为极乐世界（又名安乐国），成佛以来已历十劫，主..."
+      },
+      {
+        "index": 57,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 57,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "博客（英文名：Blogger或Weblog，中文亦音译为“部落格”“部落阁”等）是一种网络日志形式，其名称源于“Web Log”的混成词。自2000年起，博客逐渐在全球范围内流行，成为互联网社会文化的..."
+      },
+      {
+        "index": 57,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"博客是一种网络日志形式，其名称源于'Web Log'的混成词，自2000年起逐渐在全球范围内流行，成为互联网社会文化的重要组成部分，作为社..."
+      },
+      {
+        "index": 58,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 58,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "“博斯曼法案”（Bosman ruling）是欧盟法院于1995年裁决通过的一项标志性法案，由比利时足球运动员让·马克·博斯曼提出。该法案核心内容包括：认可欧盟公民身份的足球运动员在合同期满后，有权在..."
+      },
+      {
+        "index": 58,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"欧盟法院于1995年裁决通过的一项标志性法案，由比利时足球运动员让·马克·博斯曼提出，核心内容包括..."
+      },
+      {
+        "index": 59,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Religion(BaseModel):\n..."
+      },
+      {
+        "index": 59,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国佛教禅宗的重要思想理念，强调佛性本具于每个人的内心，修行者无需执着外寻，而应向内观照本心、觉悟自性\",\n    \"label\": \"R..."
+      },
+      {
+        "index": 60,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 60,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "原罪（外文名：Original Sin）是基督教最重要的教义之一，源于基督教的传说。这一术语指人类生而俱来、无法通过自身力量洗脱的罪行，其概念在宗教与哲学领域具有深远影响。作为宗教术语，原罪常被归类于..."
+      },
+      {
+        "index": 60,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"基督教最重要的教义之一，指人类生而俱来、无法通过自身力量洗脱的罪行，其概念在宗教与哲学领域具有深远影响，是理解基督教人性观与救赎理论的核心..."
+      },
+      {
+        "index": 61,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class acrobatics(BaseModel)..."
+      },
+      {
+        "index": 61,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "《参商》是一首发布于2013年11月30日的剑网三同人剧情歌，由古风歌手不才原唱，息十二作词，罗俊霖作曲。作品以剑侠情缘网络版叁中的天策将领李傲血与藏剑弟子叶问水的故事为背景，通过长达6分34秒的音乐..."
+      },
+      {
+        "index": 61,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[{\"describe\": \"《参商》是一首发布于2013年11月30日的剑网三同人剧情歌，由古风歌手不才原唱，息十二作词，罗俊霖作曲。作品以剑侠情缘网络版叁中的天策将领李傲血与藏剑弟..."
+      },
+      {
+        "index": 62,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 62,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "反渗透（英文名：reverse osmosis），又称逆渗透，是一种以压力差为推动力的膜分离技术，通过物理方式从溶液中分离出溶剂。其作用机理可由表达式N=Kh(Δp－Δπ)描述，并基于优先吸附毛细孔模..."
+      },
+      {
+        "index": 62,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"反渗透是一种以压力差为推动力的膜分离技术，通过物理方式从溶液中分离出溶剂\",\n    \"label\": \"Science\",\n    \"c..."
+      },
+      {
+        "index": 63,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class sport(BaseModel):#1\n ..."
+      },
+      {
+        "index": 63,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "反越位是足球运动中的一项重要进攻战术，主要针对防守方采用的制造越位策略。其核心作用在于通过精准的跑位和传球配合，打破对方的越位陷阱，从而创造得分机会。作为足球战术体系的关键组成部分，反越位体现了进攻方..."
+      },
+      {
+        "index": 63,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"足球运动中的一项重要进攻战术，主要针对防守方采用的制造越位策略\",\n    \"label\": \"sport\",\n    \"cn_name\"..."
+      },
+      {
+        "index": 64,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 64,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "变应原（英文名：allergen），又称超敏反应，是医学领域中与变态反应相关的重要概念。其本质是一种异常的、有害的及病理性的特异性免疫反应，具体表现为当机体受到同一抗原再次刺激后，引发组织损伤或生理功..."
+      },
+      {
+        "index": 64,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"是医学领域中与变态反应相关的重要概念，本质是一种异常的、有害的及病理性的特异性免疫反应，表现为当机体受到同一抗原再次刺激后引发组织损伤或生..."
+      },
+      {
+        "index": 65,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 65,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "可扩展标记语言（Extensible Markup Language，简称XML），是一种用于标记电子文件使其具有结构性的标记语言。作为标准通用标记语言的子集，它既保留了语言的扩展性又兼具结构化特性，..."
+      },
+      {
+        "index": 65,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"一种用于标记电子文件使其具有结构性的标记语言，作为标准通用标记语言的子集，既保留了语言的扩展性又兼具结构化特性，通过标签定义数据结构和含义，是实现跨平..."
+      },
+      {
+        "index": 66,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Single(BaseModel):\n  ..."
+      },
+      {
+        "index": 66,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "《吉祥三宝》是一首由蒙古族音乐人布仁巴雅尔创作并演唱的经典家庭主题歌曲，收录于2005年发行的专辑《天边》中。作品由布仁巴雅尔与妻子乌日娜、侄女英格玛共同演绎，以蒙汉双语呈现，生动描绘了温馨美满的家庭..."
+      },
+      {
+        "index": 66,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"蒙古族音乐人布仁巴雅尔创作并演唱的经典家庭主题歌曲，由布仁巴雅尔与妻子乌日娜、侄女英格玛共同演绎，以蒙汉双语呈现，生动描绘了温馨美满的家庭..."
+      },
+      {
+        "index": 67,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Language(BaseModel):\n..."
+      },
+      {
+        "index": 67,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"同位语从句是名词性从句的一种，在复合句中充当同位语成分，用于对前文的抽象名词进行解释说明\",\n  ..."
+      },
+      {
+        "index": 68,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 68,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "回溯法（Back Tracking Method），全称为探索与回溯法，是一种选优搜索法，也被称为试探法。其核心思想是按选优条件向前逐步搜索，以寻找问题的解决方案。当探索到某一步发现无法继续满足条件时..."
+      },
+      {
+        "index": 68,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"回溯法（Back Tracking Method），全称为探索与回溯法，是一种选优搜索法，也被称为试探法。其核心思想是按选优条件向前逐步搜索，以寻找问..."
+      },
+      {
+        "index": 69,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Entertainmentworks(Ba..."
+      },
+      {
+        "index": 69,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"《回魂夜》是1995年由世界电影制片公司出品的一部香港喜剧电影，又名《整鬼专家》。影片以奇幻恐怖为外壳，融入了典型的港式无厘头喜剧风格。故事围绕一场离..."
+      },
+      {
+        "index": 70,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 70,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"女性在绝经前后因性激素波动或减少引发的一种常见病症，主要表现为自主神经系统功能紊乱及神经心理症状\",\n  \"label\": \"Science\",\n  ..."
+      },
+      {
+        "index": 71,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 71,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 72,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 72,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"国家税务系统，是与“地税”相对称的概念，作为国家实行分税制的产物而产生。核心职能是作为中央税的重要..."
+      },
+      {
+        "index": 73,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 73,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种源自中国西汉时期的传统产后习俗，主要针对产妇人群，旨在通过一个月或更长时间的专门休养，帮助孕妇在分娩后促进生殖器官和机体的全面恢复\",..."
+      },
+      {
+        "index": 74,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 74,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "域名（英语：Domain Name），简称域名或网域，是由一串用点分隔的名称组成的互联网上某一台计算机或计算机组的标识名称，用于在数据传输过程中定位计算机的电子方位（有时也指地理位置）。其中文名为“域..."
+      },
+      {
+        "index": 74,
+        "column": "output",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "[\n  {\n    \"describe\": \"域名是由一串用点分隔的名称组成的互联网上某一台计算机或计算机组的标识名称，用于在数据传输过程中定位计算机的电子方位，具有独一无二性和不可重复性，遵循先注册..."
+      },
+      {
+        "index": 75,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class SocialEvent(BaseModel..."
+      },
+      {
+        "index": 75,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 76,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 76,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "增值税专用发票（Value-added tax）是由国家税务总局监制设计印制的一种重要税务凭证，专门面向增值税一般纳税人领购使用。它不仅是纳税人反映经济活动的核心会计凭证，还同时记录销货方的纳税义务和..."
+      },
+      {
+        "index": 76,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"增值税专用发票是由国家税务总局监制设计印制的一种重要税务凭证，专门面向增值税一般纳税人领购使用。它不仅是纳税人反映经济活动的核心会计凭证，..."
+      },
+      {
+        "index": 77,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Amusement(BaseModel):..."
+      },
+      {
+        "index": 77,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "外挂，中文拼音为[wài guà]，是一种通过欺骗或修改游戏程序以谋取不正当利益的作弊软件。其外文名可译为\"tag-onservice\"或\"cheating program\"，在专业领域属于计算机衍生..."
+      },
+      {
+        "index": 77,
+        "column": "output",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "[\n  {\n    \"describe\": \"通过欺骗或修改游戏程序以谋取不正当利益的作弊软件，通过技术手段破坏游戏的公平性，对正常游戏环境造成负面影响\",\n    \"label\": \"Amuseme..."
+      },
+      {
+        "index": 78,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internetproducts(Base..."
+      },
+      {
+        "index": 78,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种广泛存在于动植物体内的长链糖类物质，尤其在多种菇类及菌丝中含量丰富。作为对人体免疫系统极具价值的功能性成分，多糖体能够有效活化免疫细胞..."
+      },
+      {
+        "index": 79,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Amusement(BaseModel):..."
+      },
+      {
+        "index": 79,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "大型多人在线角色扮演游戏（英文全称：Massive Multiplayer Online Role-Playing Game，简称MMORPG）是一种通过互联网连接大量玩家共同参与的虚拟角色扮演游戏形..."
+      },
+      {
+        "index": 79,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种通过互联网连接大量玩家共同参与的虚拟角色扮演游戏形式，通过构建沉浸式虚拟世界，使玩家能够创建个性化角色并参与协作冒险、社交互动等多元化..."
+      },
+      {
+        "index": 80,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Terrain(BaseModel):\n ..."
+      },
+      {
+        "index": 80,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"大龙湫位于中国浙江省温州市雁荡山景区内，是当地著名的自然景观，属于典型的地形地貌类景点。这里以经行峡等著名景点而闻名，是探索自然风光和地质..."
+      },
+      {
+        "index": 81,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 81,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "婴儿肥（英文名：baby fat）是一种常见的面部特征，特指个体虽已脱离婴儿时期，但脸部仍保留类似婴儿的圆润肉感外观。这种现象多出现于圆脸和鹅蛋脸型人群，而菱形脸、方脸或锥子脸等棱角分明的脸型则极少发..."
+      },
+      {
+        "index": 81,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"婴儿肥是一种常见的面部特征，特指个体虽已脱离婴儿时期，但脸部仍保留类似婴儿的圆润肉感外观，多出现于圆脸和鹅蛋脸型人群，集中于脸部，被视为柔..."
+      },
+      {
+        "index": 82,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 82,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"以选课为核心、教师指导为辅助的教育模式，通过绩点和学分来衡量学生学习质与量的综合教学管理制度\",\n  \"label\": \"Books\",\n  \"cn_..."
+      },
+      {
+        "index": 83,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 83,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "宏（Macro）是计算机科学中的一种重要概念，其外文名称为\"Macro\"，中文名即简称为\"宏\"。它本质上是一种批量处理的称谓，主要用于自动化频繁使用的操作序列。通过预定义宏，用户可以将一系列复杂的指令..."
+      },
+      {
+        "index": 83,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"宏是计算机科学中的一种重要概念，本质上是一种批量处理的称谓，主要用于自动化频繁使用的操作序列。通过预定义宏，用户可以将一系列复杂的指令或操..."
+      },
+      {
+        "index": 84,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 84,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 85,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Character(BaseModel):..."
+      },
+      {
+        "index": 85,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "尤里（Yuri）是美国EA公司发行的即时战略游戏《命令与征服：红色警戒2》及其资料片《尤里的复仇》中的核心虚拟角色，由德国演员尤杜·奇尔饰演。他出生于1916年9月28日（非官方设定），籍贯罗马尼亚特..."
+      },
+      {
+        "index": 85,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"美国EA公司发行的即时战略游戏《命令与征服：红色警戒2》及其资料片《尤里的复仇》中的核心虚拟角色，聪明狡猾、野心勃勃，常被玩家戏称为\\\"光..."
+      },
+      {
+        "index": 86,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Character(BaseModel):..."
+      },
+      {
+        "index": 86,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "山姆大叔（英文：Uncle Sam）是美国的经典拟人化形象和广为人知的代称，其形象通常被描绘为一位精神矍铄的老人：身着星条旗纹样的礼服，头戴条纹高礼帽，留有标志性的山羊胡和鹰勾鼻，身形高瘦而目光坚定。..."
+      },
+      {
+        "index": 86,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"美国的经典拟人化形象和广为人知的代称，其形象通常被描绘为一位精神矍铄的老人：身着星条旗纹样的礼服，..."
+      },
+      {
+        "index": 87,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 87,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"以应用为中心、以计算机技术为基础的开发领域，特指在嵌入式操作系统下进行的系统开发工作，面向特定专用..."
+      },
+      {
+        "index": 88,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 88,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "工业生产总值，英文名称为Gross industrial output value，是一个重要的社会经济指标。它指的是工业增加值，用于衡量工业企业在特定报告期内以货币形式表现的工业生产活动的最终成果。..."
+      },
+      {
+        "index": 88,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"工业生产总值是一个重要的社会经济指标，指的是工业增加值，用于衡量工业企业在特定报告期内以货币形式表..."
+      },
+      {
+        "index": 89,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 89,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "常春藤联盟（英文名：Ivy League）是美国东北部新英格兰地区八所顶尖高校组成的体育赛事联盟，同时也是世界一流大学的代表。该联盟以学术卓越、历史悠久和文化影响力著称，其成员院校在全球高等教育领域享..."
+      },
+      {
+        "index": 89,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"美国东北部新英格兰地区八所顶尖高校组成的体育赛事联盟，同时也是世界一流大学的代表，以学术卓越、历史悠久和文化影响力著称，其成员院校在全球高..."
+      },
+      {
+        "index": 90,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Single(BaseModel):\n  ..."
+      },
+      {
+        "index": 90,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "《幻听》是中国创作型歌手许嵩演唱的一首经典流行歌曲，收录于其2012年7月10日发行的第四张个人专辑《梦游计》中。这首由许嵩独立完成词曲创作的作品，以细腻的情感表达和深邃的意境著称，歌曲时长4分33秒..."
+      },
+      {
+        "index": 90,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"《幻听》是中国创作型歌手许嵩演唱的一首经典流行歌曲，以细腻的情感表达和深邃的意境著称，展现了许嵩独特的音乐风格，自发行以来深受听众喜爱，成为许嵩音乐生..."
+      },
+      {
+        "index": 91,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Religion(BaseModel):\n..."
+      },
+      {
+        "index": 91,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"通过仪式使光线或灵性注入物体，通常特指为神像、佛像等圣物举行赋予灵性的典礼\",\n    \"label\": \"Religion\",\n    ..."
+      },
+      {
+        "index": 92,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Geography(BaseModel):..."
+      },
+      {
+        "index": 92,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 93,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 93,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "弱电工程（英文名：weak current engineering）是电力应用的一个重要分类，隶属于电机工程学科。其核心作用是为人们提供电力能源，通常工作频率在220V50Hz以下。作为电力能源领域的..."
+      },
+      {
+        "index": 93,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"弱电工程是电力应用的一个重要分类，隶属于电机工程学科。其核心作用是为人们提供电力能源，通常工作频率在220V50Hz以下。作为电力能源领域..."
+      },
+      {
+        "index": 94,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Publication(BaseModel..."
+      },
+      {
+        "index": 94,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "“成也萧何，败也萧何”是一句广为流传的中文谚语，源自西汉史学家司马迁所著《史记·淮阴侯列传》。该谚语以精炼的语言概括了汉初名将韩信人生轨迹的关键特征——其崛起与陨落均与丞相萧何密切相关：萧何最初力荐韩..."
+      },
+      {
+        "index": 94,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"西汉史学家司马迁所著《史记·淮阴侯列传》\",\n    \"label\": \"Publication\",\n    \"cn_name\": \"史记..."
+      },
+      {
+        "index": 95,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 95,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"是一种专为久居城市人群设计的野外生存训练活动。它通过专业机构的指导，帮助参与者提升户外适应能力和团队协作精神。这一培训形式兴起于约1992年，由机构T..."
+      },
+      {
+        "index": 96,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Economy(BaseModel):\n ..."
+      },
+      {
+        "index": 96,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"拨备率是衡量银行贷款风险防控能力的重要经济指标，反映金融机构对潜在坏账的缓冲能力，属于金融风控领域的关键参数\",\n    \"label\":..."
+      },
+      {
+        "index": 97,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 97,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"用于对目标字段进行位与运算，从而实现对当前输入位的屏蔽操作\",\n    \"label\": \"discipline\",\n    \"cn_na..."
+      },
+      {
+        "index": 98,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class acrobatics(BaseModel)..."
+      },
+      {
+        "index": 98,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[{\"describe\": \"一种源自中国的传统曲艺形式，以节奏明快、语言生动而著称，通常采用即兴说唱的方式，融合了叙事、幽默和韵律元素\", \"label\": \"acrobatics\"..."
+      },
+      {
+        "index": 99,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 99,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "斐波那契数列（Fibonacci sequence），又称黄金分割数列或兔子数列，是由意大利数学家列昂纳多·斐波那契于1202年提出的著名数列。该数列以兔子繁殖为模型引入，其定义为：F(0)=1，F(..."
+      },
+      {
+        "index": 99,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"斐波那契数列是由意大利数学家列昂纳多·斐波那契于1202年提出的著名数列，以兔子繁殖为模型引入，定义为F(0)=1，F(1)=1，F(n)..."
+      },
+      {
+        "index": 100,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 100,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"汉语成语\",\n    \"cn_name\": \"断章取义\",\n    \"en_name\": \"\",\n    \"label\": \"Word\",..."
+      },
+      {
+        "index": 101,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 101,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "暴风影音（StormPlayer）是由北京暴风科技股份有限公司开发的一款免费视频播放软件，兼容Windows XP至Windows 10操作系统。作为支持多种音视频格式的网络点播平台，它以简体中文界面..."
+      },
+      {
+        "index": 101,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"免费视频播放软件，支持多种音视频格式的网络点播平台，兼容多个Windows操作系统版本\",\n    \"label\": \"Internet\"..."
+      },
+      {
+        "index": 102,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 102,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种用于硬件设备识别的特殊序列号，通过对硬件序列号进行加密和散列处理生成的一串唯一标识符，主要用于软件授权、设备绑定等场景\",\n    \"..."
+      },
+      {
+        "index": 103,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Propernoun(BaseModel)..."
+      },
+      {
+        "index": 103,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"从天然水果及酸奶中提取的有机酸总称，具有促进角质代谢、改善肤质的作用\",\n    \"label\": \"Propernoun\",\n    \"..."
+      },
+      {
+        "index": 104,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Company(BaseModel):\n ..."
+      },
+      {
+        "index": 104,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "株式会社是日本和韩国对企业的一种特定称谓，其日文名称为“かぶしきがいしゃ”，韩语则为“주식회사”。这一名称本质上等同于汉语中的“股份（有限）公司”，主要用于日韩地区的企业组织形式。  \n\n其核心内涵源..."
+      },
+      {
+        "index": 104,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"日本和韩国对企业的一种特定称谓，等同于汉语中的“股份（有限）公司”，具有独特的家庭式管理理念，强调内部和谐与团结\",\n    \"label..."
+      },
+      {
+        "index": 105,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 105,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "梭哈，中文全称为“沙蟹”，在部分地区也被称作“港式五张”或“谷啤”，其英文原版名称为Five Card Stud。这是一种起源于19世纪的扑克类益智游戏，主要盛行于广东、澳门、香港及菲律宾等地区，至今..."
+      },
+      {
+        "index": 105,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"起源于19世纪的扑克类益智游戏，主要盛行于广东、澳门、香港及菲律宾等地区，至今仍在部分社群中流行。作为兼具策略性与心理博弈的牌类游戏，梭哈..."
+      },
+      {
+        "index": 106,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class sport(BaseModel):#1\n ..."
+      },
+      {
+        "index": 106,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"以棒打球为核心特点的集体性球类运动，具有强烈的对抗性和团队协作性\",\n    \"label\": \"sport\",\n    \"cn_name..."
+      },
+      {
+        "index": 107,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class ChineseLiterature(Bas..."
+      },
+      {
+        "index": 107,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "楚韵，又称楚歌，是春秋战国时期流传于楚国的民歌总称，其文学体裁为古诗词，作品出自楚国民间创作传统。据史料记载，《楚韵》的代表作品与刘邦、项羽等历史人物存在关联，反映了楚地独特的文化风貌与情感表达，作为..."
+      },
+      {
+        "index": 107,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"楚韵，又称楚歌，是春秋战国时期流传于楚国的民歌总称，其文学体裁为古诗词，作品出自楚国民间创作传统。..."
+      },
+      {
+        "index": 108,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Nature(BaseModel):\n  ..."
+      },
+      {
+        "index": 108,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种专业术语，属于标准化的一种形式，其核心目的在于实现通用性。该概念主要应用于工业制造、建筑设计和产品开发等领域，通过建立统一的尺寸或接口..."
+      },
+      {
+        "index": 109,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Sportsevents(BaseMode..."
+      },
+      {
+        "index": 109,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "欧洲足联欧洲联赛（UEFA Europa League，简称欧洲联赛，在台湾和香港又称欧霸杯）是由欧洲足球联合会（UEFA）主办的一项年度洲际足球俱乐部赛事。作为欧洲洲际级别比赛中重要性仅次于欧洲冠军..."
+      },
+      {
+        "index": 109,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"由欧洲足球联合会主办的一项年度洲际足球俱乐部赛事，重要性仅次于欧洲冠军联赛，每年举办一届，以激烈的竞争和高水平竞技著称\",\n    \"la..."
+      },
+      {
+        "index": 110,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 110,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"源自闽南语的常用词汇，核心含义为'不好意思'，常用于表达歉意或谦逊的态度\",\n    \"cn_name\": \"歹势\",\n    \"en_n..."
+      },
+      {
+        "index": 111,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Animal(BaseModel):\n  ..."
+      },
+      {
+        "index": 111,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"外形娇小可爱，毛发浓密如丝绒，南美洲安第斯山脉的特有物种，在生物多样性保护与宠物贸易领域均具有重要..."
+      },
+      {
+        "index": 112,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Legalterminology(Base..."
+      },
+      {
+        "index": 112,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "汇票（Money Order）是一种重要的金融票据工具，属于法律术语范畴。根据我国《票据法》第十九条规定，汇票指出票人签发的、委托付款人在见票时或指定日期无条件支付确定金额给收款人或持票人的票据。其外..."
+      },
+      {
+        "index": 112,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"指出票人签发的、委托付款人在见票时或指定日期无条件支付确定金额给收款人或持票人的票据，属于重要的金融票据工具，适用于异地结算场景，采用收妥..."
+      },
+      {
+        "index": 113,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 113,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"一种面向机器的程序设计语言，属于低级语言，通过符号化的指令集直接对应硬件操作，亦被称为符号语言\",..."
+      },
+      {
+        "index": 114,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Entertainmentworks(Ba..."
+      },
+      {
+        "index": 114,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "泡沫文学是一种现代网络环境中出现的文学现象，其名称直接来源于作品《泡沫文学》本身。这一概念最早诞生于互联网平台，其核心释义指向以追求名利和商业收益为主要目的的写作方式。这类作品通常带有明显的娱乐化标签..."
+      },
+      {
+        "index": 114,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 115,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Buddhism(BaseModel):\n..."
+      },
+      {
+        "index": 115,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"佛教核心概念之一，指通过修行达到的终极解脱境界，超越轮回之苦，回归本具的清净智慧德相\",\n    \"label\": \"Buddhism\",..."
+      },
+      {
+        "index": 116,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 116,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "溶血性贫血（英文名称：hemolytic anemia），又称溶血病或溶血症，是一种由于红细胞破坏速率增加（寿命缩短）、超过骨髓造血代偿能力而发生的贫血。该疾病属于血液科诊疗范畴，不具有传染性。其常见..."
+      },
+      {
+        "index": 116,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"一种由于红细胞破坏速率增加（寿命缩短）、超过骨髓造血代偿能力而发生的贫血\",\n  \"label\": \"Science\",\n  \"cn_name\": \"..."
+      },
+      {
+        "index": 117,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 117,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "滴度（英文名：titer/titre，符号：tt），同义名又称“效价”，是一种广泛应用于化学、病理学及免疫学领域的浓度表述术语。其核心功能是通过量化标准（如抗体或抗原的稀释倍数）来精确描述溶液中特定物..."
+      },
+      {
+        "index": 117,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种广泛应用于化学、病理学及免疫学领域的浓度表述术语，通过量化标准（如抗体或抗原的稀释倍数）来精确描述溶液中特定物质的活性浓度\",\n   ..."
+      },
+      {
+        "index": 118,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 118,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "激素，中文拼音为“Ji Su”，外文名称为“hormone”（音译“荷尔蒙”），是一种由内分泌细胞产生的关键调节物质。其希腊文原意“奋起活动”恰如其分地体现了生理特性——激素对机体代谢、生长、发育、繁..."
+      },
+      {
+        "index": 118,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"激素是一种由内分泌细胞产生的关键调节物质，对机体代谢、生长、发育、繁殖以及性别分化、性欲和性活动等过程起着至关重要的调控作用\",\n    ..."
+      },
+      {
+        "index": 119,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Terrain(BaseModel):\n ..."
+      },
+      {
+        "index": 119,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"灵峰是雁荡山东大门景区，以独特的地形地貌著称，是雁荡山的重要组成部分，集自然美景与人文景观于一体\",\n    \"label\": \"Terr..."
+      },
+      {
+        "index": 120,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 120,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "物流管理（Logistics Management）是一门以优化社会再生产过程中物质资料流动为核心目标的综合性学科。它基于实体流动的客观规律，运用管理学的原理与科学方法，对物流活动进行全面系统的计划、..."
+      },
+      {
+        "index": 120,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"物流管理是一门以优化社会再生产过程中物质资料流动为核心目标的综合性学科。它基于实体流动的客观规律，运用管理学的原理与科学方法，对物流活动进行全面系统的..."
+      },
+      {
+        "index": 121,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Religion(BaseModel):\n..."
+      },
+      {
+        "index": 121,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "犹太教（Judaism）是世界三大一神信仰中历史最悠久且最为古老的宗教，它不仅是犹太民族的核心信仰体系，更是其独特生活方式与文化认同的根基。该宗教外文名称为Judaism，希伯来语别名“יהדות‎ ..."
+      },
+      {
+        "index": 121,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"世界三大一神信仰中历史最悠久且最为古老的宗教，犹太民族的核心信仰体系与生活方式根基，以独一上帝为信..."
+      },
+      {
+        "index": 122,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Language(BaseModel):\n..."
+      },
+      {
+        "index": 122,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "独立主格结构（Absolute Construction）是英语语法中的一种特殊句式结构，由前后两部分组成：前一部分通常由名词或代词充当，后一部分则由非谓语动词（包括不定式、现在分词或过去分词）、形容..."
+      },
+      {
+        "index": 122,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"独立主格结构是英语语法中的一种特殊句式结构，由前后两部分组成，在句中作状语，用于表示时间、原因、条件、伴随等逻辑关系\",\n    \"lab..."
+      },
+      {
+        "index": 123,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 123,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"形容物体表面色彩混杂、斑斓多样的视觉效果，常用于文学、艺术和传统美学描述中，体现中国语言对自然与人..."
+      },
+      {
+        "index": 124,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medicalterminology(Ba..."
+      },
+      {
+        "index": 124,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "生物工程（英文名：bioengineering）是一门始于20世纪70年代初的新兴综合性应用学科，其核心融合了微生物学、生物化学与分子生物学等多学科知识。20世纪90年代，基于系统论的系统生物工程概念..."
+      },
+      {
+        "index": 124,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"一门始于20世纪70年代初的新兴综合性应用学科，其核心融合了微生物学、生物化学与分子生物学等多学科..."
+      },
+      {
+        "index": 125,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 125,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "生辰八字，简称八字，是中国传统命理学中的重要概念，指一个人出生时的干支历日期。它由年、月、日、时四个时间单位组成，每个单位对应一柱干支（天干地支各一字），四柱合共八个字，故得名“八字”。其外文名称为“..."
+      },
+      {
+        "index": 125,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国传统命理学中的重要概念，指一个人出生时的干支历日期，由年、月、日、时四个时间单位组成，每个单位对应一柱干支，四柱合共八个字，常被用于分..."
+      },
+      {
+        "index": 126,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 126,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"应用计算机等现代化技术进行电子信息控制和信息处理的重要学科，研究信息的获取与处理方法，以及电子设备与信息系统的设计、开发、应用和集成\",\n..."
+      },
+      {
+        "index": 127,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 127,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"电子公告牌系统是一种基于计算机网络的交互式信息服务平台。用户可通过终端程序接入Internet，实现数据或程序下载、文件上传、新闻阅读以及..."
+      },
+      {
+        "index": 128,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 128,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "电离（英文名：Ionization）是一种重要的化学过程，指电解质在特定条件下解离产生自由离子的现象。电解质可以是分子化合物（如乙酸CH₃COOH、氨水NH₃·H₂O、氢硫酸H₂S、氯化氢HCl等），..."
+      },
+      {
+        "index": 128,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"电解质在特定条件下解离产生自由离子的化学过程，能够形成可自由移动的离子，从而赋予溶液导电性等特性\",\n  \"label\": \"Science\",\n  ..."
+      },
+      {
+        "index": 129,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 129,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一类在溶于水溶液或处于熔融状态下能够导电的化合物\",\n    \"label\": \"Science\",\n    \"cn_name\": \"电解..."
+      },
+      {
+        "index": 130,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 130,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"开源免费的P2P文件共享软件，基于eDonkey2000网络的软件产品，专为Windows系统设计，通过分布式网络架构实现高效的文件共享功能，遵循GN..."
+      },
+      {
+        "index": 131,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 131,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "百度百科（Baidu Baike）是百度公司于2006年4月20日推出的中文网络百科全书平台，定位为\"全球最大的中文百科全书\"。其口号\"让人类平等地认知世界\"体现了平台开放共享的核心理念，用户可通过\"..."
+      },
+      {
+        "index": 131,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"百度公司推出的中文网络百科全书平台，定位为'全球最大的中文百科全书'，口号'让人类平等地认知世界'，践行'用科技让复杂的世界更简单'的企业..."
+      },
+      {
+        "index": 132,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medicalterminology(Ba..."
+      },
+      {
+        "index": 132,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "碳水化合物（Carbohydrate），又称糖类化合物，是一类由碳、氢和氧三种元素组成的有机化合物。其氢氧原子比例与水的结构相似（2:1），故得此名。作为生命活动的主要能量来源，碳水化合物广泛存在于谷..."
+      },
+      {
+        "index": 132,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"碳水化合物（Carbohydrate），又称糖类化合物，是一类由碳、氢和氧三种元素组成的有机化合物..."
+      },
+      {
+        "index": 133,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 133,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "碳酸氢钠（Sodium Bicarbonate），化学式为NaHCO₃，是一种常见的无机化合物，俗称小苏打、重碳酸钠或酸式碳酸钠。其分子量为84.01，CAS登录号为144-55-8，EINECS登录..."
+      },
+      {
+        "index": 133,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[{\n  \"describe\": \"碳酸氢钠是一种常见的无机化合物，化学式为NaHCO₃，俗称小苏打、重碳酸钠或酸式碳酸钠。外观为白色粉末或单斜晶结晶性粉末，广泛应用于日常生活和工业领..."
+      },
+      {
+        "index": 134,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 134,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"在文件读写过程中产生的不连续文件片段，具体表现为文件数据被分散保存到磁盘的各个不同区域，而非连续存储在相邻的簇中。这种碎片化现象会显著拖慢机器的运行速..."
+      },
+      {
+        "index": 135,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 135,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "在一个铁片内部，分散着无数微小而独特的磁性单元，这些单元被科学界称为“磁筹”。作为材料磁性的基本载体，磁筹的本质是微观尺度上自发磁化的小区域，其定向排列共同构成了宏观物体的磁性特征。这一概念不仅揭示了..."
+      },
+      {
+        "index": 135,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"磁筹是铁片内部无数微小而独特的磁性单元，作为材料磁性的基本载体，其本质是微观尺度上自发磁化的小区域，定向排列共同构成了宏观物体的磁性特征。这一概念揭示..."
+      },
+      {
+        "index": 136,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Religion(BaseModel):\n..."
+      },
+      {
+        "index": 136,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国佛教的重要学说，源于梵文，融合宗教哲学与实践修持，强调通过冥想与顿悟追求心灵解脱\",\n    \"label\": \"Religion\",..."
+      },
+      {
+        "index": 137,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 137,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "立克次氏体（学名：Rickettsia prowazekii，别称落基山斑疹）是一种革兰氏阴性病原体，属于细菌界变形菌门α-变形菌纲。其命名源于美国病理学家霍华德·泰勒·立克次（Howard Tayl..."
+      },
+      {
+        "index": 137,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种革兰氏阴性病原体，属于细菌界变形菌门α-变形菌纲，具有专性细胞内寄生特性，主要通过节肢动物媒介传播给人类，引发斑疹伤寒等严重发热性疾病..."
+      },
+      {
+        "index": 138,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Amusement(BaseModel):..."
+      },
+      {
+        "index": 138,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"韩国导演安兵基执导的惊悚电影，讲述围绕神秘通灵游戏引发的恐怖故事，融合心理惊悚与超自然元素\",\n    \"label\": \"Amuseme..."
+      },
+      {
+        "index": 139,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Literature(BaseModel)..."
+      },
+      {
+        "index": 139,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"是指20世纪60年代出生、并于20世纪80年代中下叶登上中国诗坛的一批重要诗人群体。这一流派正式出现于1982年，以韩东、于坚、徐敬亚等为..."
+      },
+      {
+        "index": 140,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 140,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "《第五类接触》是一部以科学领域为背景的书籍，主要探讨人类通过友好信息与外星文明建立联系的可能性。这一概念源自著名的“罗斯威尔事件”，该事件被视为外星文明研究的标志性案例。书中详细分析了与UFO相关的现..."
+      },
+      {
+        "index": 141,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 141,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"外观呈现红色、橙红色或棕红色的天然食品类别\",\n  \"label\": \"Live\",\n  \"cn_name\": \"红色食品\",\n  \"en_name\"..."
+      },
+      {
+        "index": 142,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Novel(BaseModel):\n   ..."
+      },
+      {
+        "index": 142,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 143,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Publication(BaseModel..."
+      },
+      {
+        "index": 143,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "纵横家是中国古代思想流派之一，在《汉书·艺文志》中被列为“九流”中的重要一派，其外文名译为zhonghengjia。这一学派以“合纵连横”的权谋策略著称（又称合纵连横），创始人为鬼谷子，代表性人物包括..."
+      },
+      {
+        "index": 143,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"纵横家是中国古代思想流派之一，在《汉书·艺文志》中被列为'九流'中的重要一派，以'合纵连横'的权谋策略著称，创始人为鬼谷子，代表性人物包括..."
+      },
+      {
+        "index": 144,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 144,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "结婚恐惧症，又称婚前恐惧症（英文名称：gamophobia），是一种常见的心理现象，多发于临近婚期的准新人群体。其主要表现为对婚姻持久性的怀疑和恐惧，或对婚后生活困难产生过度担忧，导致心理压力增大。常..."
+      },
+      {
+        "index": 144,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"结婚恐惧症是一种常见的心理现象，多发于临近婚期的准新人群体，主要表现为对婚姻持久性的怀疑和恐惧，或对婚后生活困难产生过度担忧，导致心理压力增大\",\n ..."
+      },
+      {
+        "index": 145,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Communication(BaseMod..."
+      },
+      {
+        "index": 145,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "结构化查询语言（Structured Query Language），简称SQL（发音：/ˈes kjuː ˈel/ \"S-Q-L\"），是一种特殊目的的编程语言，主要用于数据库查询和程序设计。作为关系..."
+      },
+      {
+        "index": 145,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种特殊目的的编程语言，主要用于数据库查询和程序设计，作为关系数据库系统的核心工具，支持数据的存取、更新、查询及管理操作\",\n    \"l..."
+      },
+      {
+        "index": 146,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Specialtyproducts(Bas..."
+      },
+      {
+        "index": 146,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "绿茶（Green Tea），又称苦茗，是中国的主要茶类之一。它以茶树的新叶或嫩芽为原料，经杀青、整形、烘干等非发酵工艺制作而成，完整保留了茶叶的天然成分。绿茶富含茶多酚和咖啡碱等营养成分，具有醒脑提神..."
+      },
+      {
+        "index": 146,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"绿茶是中国的主要茶类之一，以茶树的新叶或嫩芽为原料，经杀青、整形、烘干等非发酵工艺制作而成，完整保..."
+      },
+      {
+        "index": 147,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 147,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "缓存（英文名：cache）是数据交换的缓冲区，属于IT技术领域，主要应用于硬件范畴。当某一硬件需要读取数据时，会首先从缓存中进行查找。如果目标数据存在，则直接执行操作；若未找到，则进一步从内存中获取。..."
+      },
+      {
+        "index": 147,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"数据交换的缓冲区，当某一硬件需要读取数据时，会首先从缓存中进行查找。如果目标数据存在，则直接执行操作；若未找到，则进一步从内存中获取。这种..."
+      },
+      {
+        "index": 148,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Software(BaseModel):\n..."
+      },
+      {
+        "index": 148,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"系统默认状态，主要用于描述软件或系统在未进行用户自定义设置时自动采用的预设参数或配置方案\",\n  ..."
+      },
+      {
+        "index": 149,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 149,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"网游小说是当代文学的一个重要分支，其诞生与网络游戏《传奇》的兴起密切相关。随着网游热潮在20世纪初的爆发，大量玩家对虚拟世界的沉浸体验催生..."
+      },
+      {
+        "index": 150,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 150,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "美国有线电视新闻网（Cable News Network，简称CNN）由特德·特纳于1980年6月创立，是特纳广播公司（TBS）旗下具有全球影响力的新闻媒体机构。总部位于美国佐治亚州亚特兰大，CNN通..."
+      },
+      {
+        "index": 150,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"由特德·特纳于1980年6月创立，是特纳广播公司（TBS）旗下具有全球影响力的新闻媒体机构，通过卫星向全球有线电视网和卫星电视用户提供全天..."
+      },
+      {
+        "index": 151,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Governmentagency(Base..."
+      },
+      {
+        "index": 151,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "美国联邦调查局（中文简称：FBI；外文全称：Federal Bureau of Investigation）是美国司法部下属的重要情报警务机构，成立于1935年，总部位于弗吉尼亚州匡提科。该机构以\"忠..."
+      },
+      {
+        "index": 151,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"美国司法部下属的重要情报警务机构，成立于1935年，总部位于弗吉尼亚州匡提科。该机构以'忠诚、勇敢..."
+      },
+      {
+        "index": 152,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 152,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"由两个或两个以上利益主体通过集股经营方式自愿结合的企业组织形式，本质可视为一种特殊的有限责任公司，核心特征包括发行股票等市场化运作机制\",..."
+      },
+      {
+        "index": 153,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 153,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "股权分置是指中国A股市场上的上市公司股份根据能否在证券交易所上市交易这一核心问题，被区分为流通股和非流通股两种类型。这一制度主要包含A股市场中的上市公司股份，其本质是通过区分股份的流通属性来管理市场交..."
+      },
+      {
+        "index": 153,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国A股市场上的上市公司股份根据能否在证券交易所上市交易被区分为流通股和非流通股两种类型，这一制度主要包含A股市场中的上市公司股份，通过区..."
+      },
+      {
+        "index": 154,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 154,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"一种常见的油性物质，广泛存在于动植物体内。作为脂类的重要组成部分，脂肪不仅是生物体的关键能量来源，还在生命活动中扮演着重要角色。从定义上来看，它涵盖油..."
+      },
+      {
+        "index": 155,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 155,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"脑内部的腔隙，承担脑脊液生成与循环的关键功能，对维持颅内压稳定和神经保护具有重要作用\",\n    \"label\": \"Medical\",\n..."
+      },
+      {
+        "index": 156,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 156,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"表演戏剧、拍摄影视作品或制作节目所依据的文本基础，通过对话、场景说明和动作描述构建叙事框架，兼具文学性与实用性\",\n    \"label\"..."
+      },
+      {
+        "index": 157,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Amusement(BaseModel):..."
+      },
+      {
+        "index": 157,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "脱口秀（英文名：talk show）是一种流行于广播与电视领域的娱乐性节目，也被称为谈话节目。其核心形式为观众聚集在演播现场，围绕主持人提出的话题进行互动讨论。该节目以轻松开放的主持风格为特点，兼具娱..."
+      },
+      {
+        "index": 157,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种流行于广播与电视领域的娱乐性节目，也被称为谈话节目。其核心形式为观众聚集在演播现场，围绕主持人提出的话题进行互动讨论。该节目以轻松开放..."
+      },
+      {
+        "index": 158,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 158,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"膳食纤维是一种多糖，它既不能被胃肠道消化吸收，也不能产生能量。作为人体所需的第七大营养素，膳食纤维在维持消化系统健康、促进肠道蠕动和预防便秘方面发挥着..."
+      },
+      {
+        "index": 159,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 159,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"自动取款机（又称自动柜员机）是一种广泛应用于日常生活的金融自助服务设备，集成了多项便民功能：除了最基础的现金取款服务外，还可提供账户余额查询、密码修改..."
+      },
+      {
+        "index": 160,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 160,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "自然哲学（英文名：philosophy of nature）是现代自然科学的重要前身，其核心在于对人类所面对的自然界进行哲学层面的深入思考。这一学科以形而上学观点为基础，致力于解释自然现象的本质与规律..."
+      },
+      {
+        "index": 161,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Buddhism(BaseModel):\n..."
+      },
+      {
+        "index": 161,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"佛陀或高僧大德涅槃火化后形成的结晶体，被视作修行者戒定慧功德的物质化显现，是信徒礼拜供奉的对象\",\n    \"label\": \"Buddh..."
+      },
+      {
+        "index": 162,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Buddhism(BaseModel):\n..."
+      },
+      {
+        "index": 162,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "般若（bōrě），梵语Prajna的音译，是佛教核心术语之一。其意译为“辨识智慧”或“终极智慧”，特指对宇宙本质如实认知的最高智慧形式。作为宗教术语，般若不仅代表超越世俗认知的觉悟智慧，更是佛教修行者..."
+      },
+      {
+        "index": 162,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"对宇宙本质如实认知的最高智慧形式，超越世俗认知的觉悟智慧，佛教修行者追求解脱的核心概念\",\n    \"label\": \"Buddhism\"..."
+      },
+      {
+        "index": 163,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 163,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 164,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 164,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": []\n}\n```"
+      },
+      {
+        "index": 165,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Character(BaseModel):..."
+      },
+      {
+        "index": 165,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "蚩尤是中国上古时代九黎氏族部落联盟的首领，被尊称为“兵主”，外文名译为“ChiYou”。作为牛图腾和鸟图腾氏族的领袖，他骁勇善战，据传与炎帝同属一个部落。蚩尤出生于公元前2230年左右的黄河中下游流域..."
+      },
+      {
+        "index": 165,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国上古时代九黎氏族部落联盟的首领，被尊称为“兵主”，骁勇善战，据传与炎帝同属一个部落，领导部落取得了显著成就，被后世誉为“中华人文初祖”..."
+      },
+      {
+        "index": 166,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Entertainmentworks(Ba..."
+      },
+      {
+        "index": 166,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"改编自吉尔莫·德尔·托罗与查克·霍根联合创作同名小说的美国恐怖科幻剧集，剧情融合了科幻与恐怖元素，围绕一场神秘的吸血鬼病毒爆发事件展开，讲述了人类与古..."
+      },
+      {
+        "index": 167,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medical(BaseModel):\n ..."
+      },
+      {
+        "index": 167,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "血象，中文又称“血行规检查”，外文名称为blood routine examination，是医学领域中一项基础而重要的临床检验项目。它通过对人体外周血中血液细胞数量与质量的综合分析，为疾病诊断提供关..."
+      },
+      {
+        "index": 167,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"医学领域中一项基础而重要的临床检验项目，通过对人体外周血中血液细胞数量与质量的综合分析，为疾病诊断提供关键依据\",\n    \"label\"..."
+      },
+      {
+        "index": 168,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medicalterminology(Ba..."
+      },
+      {
+        "index": 168,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一类极小的、非运动性的专性细胞内微生物，主要寄生于动物细胞内，常见于儿童等群体，引发的典型疾病包括沙眼，只能在宿主细胞内生长繁殖\",\n  ..."
+      },
+      {
+        "index": 169,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 169,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"对软件或程序中的漏洞或缺陷进行修复的代码片段\",\n    \"label\": \"Internet\",\n    \"cn_name\": \"补丁\"..."
+      },
+      {
+        "index": 170,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Language(BaseModel):\n..."
+      },
+      {
+        "index": 170,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"动词的一种重要形式，用于描述主语与谓语动词之间的逻辑关系，通过特定的结构来表达动作的承受者而非执行者\",\n    \"label\": \"La..."
+      },
+      {
+        "index": 171,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class History(BaseModel):\n ..."
+      },
+      {
+        "index": 171,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"西汉长信宫灯是中国汉代青铜器的杰出代表，1968年出土于河北省满城县中山靖王刘胜之妻窦绾的墓葬。这..."
+      },
+      {
+        "index": 172,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Amusement(BaseModel):..."
+      },
+      {
+        "index": 172,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "角色扮演游戏（Role-playing game），简称RPG，是一种以角色扮演为核心的电子游戏类型。其名称来源于英文\"Role-playing game\"的直译，中文常简称为RPG。这类游戏的核心特..."
+      },
+      {
+        "index": 172,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"以角色扮演为核心的电子游戏类型，玩家通过操控虚拟角色在规则系统框架内完成叙事和任务，通过沉浸式体验和策略决策提供娱乐价值\",\n    \"l..."
+      },
+      {
+        "index": 173,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 173,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "解压缩软件WINRAR是一款广受欢迎的压缩工具，其外文名直接取自软件名称。作为3.x格式的典型代表，该软件以界面友好、操作便捷著称，在压缩效率和处理速度方面均表现优异。作为互联网领域的常用工具，WIN..."
+      },
+      {
+        "index": 174,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 174,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"计提是一种常见的财务和会计运算规则，其核心含义为'计算和提取'。这一概念广泛应用于企业财务管理中，用于预先核算和分配特定费用或负债，例如计提折旧、计提..."
+      },
+      {
+        "index": 175,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 175,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"辞书学领域的专业术语，特指词典中收录的词语及其对应的解释文本。作为语言文化的重要载体，通过系统化的释义帮助使用者准确理解词语的含义、用法及..."
+      },
+      {
+        "index": 176,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Character(BaseModel):..."
+      },
+      {
+        "index": 176,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "诺顿（外文名：Nuo Dun）是国产三维动画《画江湖之换世门生》中的第三男主角，由配音演员王凯献声。作为鸿门的重要成员，他被称为“诺顿署长”或“鸿门门花”，于动画第3集正式登场。该角色是《画江湖》系列..."
+      },
+      {
+        "index": 176,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"国产三维动画《画江湖之换世门生》中的第三男主角，鸿门的重要成员，被称为“诺顿署长”或“鸿门门花”，于动画第3集正式登场，是《画江湖》系列第..."
+      },
+      {
+        "index": 177,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 177,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"读书时为了记录自己的心得体会或整理文中精彩内容而制作的笔记\",\n    \"cn_name\": \"读书笔记\",\n    \"en_name\":..."
+      },
+      {
+        "index": 178,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 178,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"贡丸是一种以新鲜猪肉或冷冻猪肉为主要原料制成的肉糜制品。它通过绞肉、擂溃、煮制、成型、冷却和速冻等工艺精制而成，具有细腻的口感和鲜美的风味。作为优质的..."
+      },
+      {
+        "index": 179,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 179,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"会计实践中一个常见的习惯性术语，虽然未被正式纳入会计学规范体系，但在实际业务操作中广泛使用，主要用..."
+      },
+      {
+        "index": 180,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Economicfigures(BaseM..."
+      },
+      {
+        "index": 180,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"国家根据宏观经济目标制定的指导财政分配活动及处理财政关系的基本准则，通过税收、公共支出和政府债务等工具调节社会经济运行\",\n    \"la..."
+      },
+      {
+        "index": 181,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Politics(BaseModel):#..."
+      },
+      {
+        "index": 181,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种以私有制为基础的经济制度，其核心特征为资本归个人或私人实体所有。强调市场机制、私有财产权和利润导向的生产方式，对全球经济社会发展产生了..."
+      },
+      {
+        "index": 182,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Location(BaseModel):\n..."
+      },
+      {
+        "index": 182,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"赔率起源于欧洲，由英国人奥格登于1790年发明，是博彩公司的核心指标之一，具有鲜明的行业标签和地域属性\",\n    \"label\": \"L..."
+      },
+      {
+        "index": 183,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technology(BaseModel)..."
+      },
+      {
+        "index": 183,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "超线程（英文名：Super-Threading/Hyper-Threading）是由英特尔公司研发的一项计算机处理技术，于2002年正式发布。该技术通过优化处理器内核的资源分配，使单个物理核心能够同时..."
+      },
+      {
+        "index": 183,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"超线程是由英特尔公司研发的一项计算机处理技术，通过优化处理器内核的资源分配，使单个物理核心能够同时处理多个线程任务，从而提升多任务环境下的..."
+      },
+      {
+        "index": 184,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 184,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一种由致病性真菌感染引起的皮肤疾病\",\n    \"label\": \"Science\",\n    \"cn_name\": \"足癣\",\n    ..."
+      },
+      {
+        "index": 185,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 185,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "转义字符，中文名为“转义字符”，外文名称为“Data Link Escape Character”，在编程领域中被广泛使用。它也被称为“数据传送换码字符”，主要用于通信控制。根据定义，所有的ASCII..."
+      },
+      {
+        "index": 185,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"转义字符在编程领域中被广泛使用，主要用于通信控制，所有的ASCII码都可以通过“\\\\”加数字（通常是8进制数字）来表示，帮助处理特殊字符和..."
+      },
+      {
+        "index": 186,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Internet(BaseModel):\n..."
+      },
+      {
+        "index": 186,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "软件（中国大陆及香港用语，台湾称作软体，英文：Software）是一系列按照特定顺序组织的计算机数据和指令的集合。作为数字化时代的核心组成部分，软件根据应用类别可分为系统软件、应用软件等多种类型。其开..."
+      },
+      {
+        "index": 186,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"一系列按照特定顺序组织的计算机数据和指令的集合\",\n    \"label\": \"Internet\",\n    \"cn_name\": \"软件..."
+      },
+      {
+        "index": 187,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Publication(BaseModel..."
+      },
+      {
+        "index": 187,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "达摩克利斯之剑（外文名：The Sword of Damocles），又称悬顶之剑，是一个源自古希腊文化轶事的经典典故。该典故通过达摩克利斯这一文学形象，象征时刻存在的危险与隐忧。作为出版物中常见的文..."
+      },
+      {
+        "index": 187,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"源自古希腊文化轶事的经典典故，象征时刻存在的危险与隐忧，警示人们权力与财富背后往往伴随着潜在的危机\",\n    \"label\": \"Pub..."
+      },
+      {
+        "index": 188,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Character(BaseModel):..."
+      },
+      {
+        "index": 188,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"蒙古族干部，中共党员，毕业于内蒙古党校，拥有本科学历，展现出坚定的政治立场和优秀的专业素养\",\n ..."
+      },
+      {
+        "index": 189,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 189,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"一种常见的鼻黏膜非感染性炎性疾病\",\n  \"label\": \"Science\",\n  \"cn_name\": \"过敏性鼻炎\",\n  \"en_name\":..."
+      },
+      {
+        "index": 190,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 190,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "还原精灵（英文名：The Restore Wizard）是一款专业的安全软件，其主要功能是保护用户硬盘数据及文件的安全。该软件通过将硬盘设置为不可写状态，有效防止数据被篡改或丢失，同时能够在短短几秒钟..."
+      },
+      {
+        "index": 190,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"还原精灵是一款专业的安全软件，通过将硬盘设置为不可写状态保护用户硬盘数据及文件安全，能够在几秒钟内快速完成数据备份与恢复，仅占用硬盘空间约万分之一\",..."
+      },
+      {
+        "index": 191,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class ChineseLiterature(Bas..."
+      },
+      {
+        "index": 191,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[{\"describe\": \"《通灵师》是一部连载于红袖添香网的幻情小说，作者夏风之圣痕以独特的笔触构建了一个充满奇幻色彩的故事世界。作品标签\\\"中国文学\\\"彰显其文化底蕴，目前小说仍..."
+      },
+      {
+        "index": 192,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Company(BaseModel):\n ..."
+      },
+      {
+        "index": 192,
+        "column": "input",
+        "issue": "包含URL",
+        "pattern": "http[s]?://\\S+",
+        "content": "通用汽车公司（General Motors Corporation，简称GM）是一家全球知名的汽车制造企业，总部位于美国密歇根州底特律。该公司由威廉·杜兰特于1908年9月16日创立，至今已成为世界汽..."
+      },
+      {
+        "index": 192,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"全球知名的汽车制造企业，总部位于美国密歇根州底特律，由威廉·杜兰特于1908年9月16日创立，旗下拥有多个知名品牌，包括雪佛兰、别克、GM..."
+      },
+      {
+        "index": 193,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class discipline(BaseModel)..."
+      },
+      {
+        "index": 193,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "速录是一种专门对语音或文本信息进行实时采集与整理的技术性工作，其从业人员需具备高度的信息辨别、采集记忆能力以及语言文字的理解组织能力。这一职业通常运用速录机或速录软件作为辅助工具，在会议、庭审、直播等..."
+      },
+      {
+        "index": 193,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"专门对语音或文本信息进行实时采集与整理的技术性工作，从业人员需具备高度的信息辨别、采集记忆能力以及语言文字的理解组织能力，运用速录机或速录..."
+      },
+      {
+        "index": 194,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 194,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "邻苯甲酰磺酰亚胺（Saccharin），俗称糖精，是一种常见的人工合成甜味剂，其化学式为C7H5O3NS，分子量为183.18。外观呈白色结晶粉末，熔点为228.8～229.7℃，密度约为0.828克..."
+      },
+      {
+        "index": 194,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"邻苯甲酰磺酰亚胺（Saccharin），俗称糖精，是一种常见的人工合成甜味剂，广泛应用于食品和饮料工业中，用以提供甜味而不增加能量摄入。具有一定的安全..."
+      },
+      {
+        "index": 195,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Society(BaseModel):\n ..."
+      },
+      {
+        "index": 195,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"建筑行业中在材料采购和仓储管理过程中所产生的相关费用，包括运输、储存、保险及管理等环节的成本\",\n..."
+      },
+      {
+        "index": 196,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Medicalterminology(Ba..."
+      },
+      {
+        "index": 196,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "釉质（中文学名：釉质），在医学术语中特指覆盖于牙冠表层的半透明白色硬组织。作为人体口腔内分布的重要结构，它属于动物界生物组织的一种。其洛氏硬度高达340（Knoop硬度值），是自然界中最坚硬的组织之一..."
+      },
+      {
+        "index": 196,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"覆盖于牙冠表层的半透明白色硬组织，是人体口腔内分布的重要结构，属于动物界生物组织的一种，洛氏硬度高..."
+      },
+      {
+        "index": 197,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Economy(BaseModel):\n ..."
+      },
+      {
+        "index": 197,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"由一个承销者作为牵头方，联合多个承销者共同参与包销活动，各承销方通过竞争方式确定各自的包销额度，并严格按此额度承担相应的发行风险，根据包销..."
+      },
+      {
+        "index": 198,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 198,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "镜像站点（英文名：Mirror Site）是一种通过将网站的多个副本分布在不同服务器上来提升网络服务效率的技术方案。其核心作用在于提高用户访问速度：当主站流量过大或响应较慢时，用户可自动转向访问量较少..."
+      },
+      {
+        "index": 198,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"一种通过将网站的多个副本分布在不同服务器上来提升网络服务效率的技术方案，核心作用在于提高用户访问速度，当主站流量过大或响应较慢时，用户可自动转向访问量..."
+      },
+      {
+        "index": 199,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Books(BaseModel):\n   ..."
+      },
+      {
+        "index": 199,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "阴阳（Yin and yang）是中国古代道家哲学的核心概念，其外文名称为“Yin and yang”。作为一种简朴而博大的思想体系，阴阳被定义为自然界的客观规律，代表着一切事物的本性与关系表达。这一..."
+      },
+      {
+        "index": 199,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"阴阳是中国古代道家哲学的核心概念，代表自然界的客观规律和一切事物的本性与关系表达，被广泛应用于中医、天文、社会伦理等领域\",\n    \"l..."
+      },
+      {
+        "index": 200,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class ReligiousFigures(Base..."
+      },
+      {
+        "index": 200,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "阿门（Amen），中文又译作阿们，其天主教旧译亚孟、东正教译阿民，源自希伯来语，原意为\"诚心所愿\"或\"实实在在的\"。作为犹太教与基督宗教共用的宗教仪式用语，它在祷告和礼拜中用于表达对祈愿的坚定认同与衷..."
+      },
+      {
+        "index": 200,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"阿门（Amen），中文又译作阿们，其天主教旧译亚孟、东正教译阿民，源自希伯来语，原意为\\\"诚心所愿\\\"或\\\"实实在在的\\\"。作为犹太教与基..."
+      },
+      {
+        "index": 201,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Technologyproducts(Ba..."
+      },
+      {
+        "index": 201,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"Technologyproducts\": [\n    {\n      \"describe\": \"精密钟表调速装置，通过旋转框架结构有效抵消地心引力对机芯运行造成的误差，显著提..."
+      },
+      {
+        "index": 202,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Architecture(BaseMode..."
+      },
+      {
+        "index": 202,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "隐蔽工程（英文名：concealed works）是建筑行业中的重要概念，指建筑物或构筑物施工过程中被埋置于内部并被外部材料覆盖后无法直接查看的工程部分，例如预埋管线、结构钢筋或防水层等。这类工程在完..."
+      },
+      {
+        "index": 202,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"建筑物或构筑物施工过程中被埋置于内部并被外部材料覆盖后无法直接查看的工程部分，例如预埋管线、结构钢..."
+      },
+      {
+        "index": 203,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Mountain(BaseModel):\n..."
+      },
+      {
+        "index": 203,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"素有“海上名山、寰中绝胜”之美誉，是中国华东地区著名的自然与文化双遗产地。以山水奇秀著称，被誉为“东南第一山”。因古时芦苇茂密、结草为荡而..."
+      },
+      {
+        "index": 204,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Culture(BaseModel):\n ..."
+      },
+      {
+        "index": 204,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"中国历史上著名的典故，最早出自司马迁《史记·卷七·项羽本纪》。传说楚霸王项羽力大无穷，在上弓弦时无需借助工具，只需将弓弦一端固定，而后单凭..."
+      },
+      {
+        "index": 205,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 205,
+        "column": "input",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "音标（International Phonetic Alphabet，简称IPA）是用于记录音素的标准化符号系统，由H·斯维斯特、P·帕西琼斯等学者于1888年提出，故又称“IPA”。作为语言学与语音..."
+      },
+      {
+        "index": 205,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"用于记录音素的标准化符号系统\",\n    \"cn_name\": \"音标\",\n    \"en_name\": \"International P..."
+      },
+      {
+        "index": 206,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Live(BaseModel):\n    ..."
+      },
+      {
+        "index": 206,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"馒头，又称馍、蒸馍或馍馍，是中国传统特色面食之一，起源于南方地区，相传由诸葛亮发明。它以面粉、水、酵母和苏打为主要原料，经过发酵和蒸制而成，形状通常圆..."
+      },
+      {
+        "index": 207,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 207,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"源自中国古代的汉语词语，特指传说中害人鬼怪的统称\",\n    \"cn_name\": \"魑魅魍魉\",\n    \"en_name\": \"evi..."
+      },
+      {
+        "index": 208,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Animal(BaseModel):\n  ..."
+      },
+      {
+        "index": 208,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"entities\": [\n    {\n      \"describe\": \"古代传说中描述的一种大型海洋生物，通常被称作海里的大龟或大鳖\",\n      \"cn_name\":..."
+      },
+      {
+        "index": 209,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Science(BaseModel):\n ..."
+      },
+      {
+        "index": 209,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n{\n  \"describe\": \"麻疹是儿童最常见的急性呼吸道传染病之一，由感染麻疹病毒引起，具有强传染性。其主要通过飞沫传播，常见症状包括发热、上呼吸道炎症、麻疹黏膜斑和皮疹等。该病..."
+      },
+      {
+        "index": 210,
+        "column": "instruction",
+        "issue": "过多空格(5个以上)",
+        "pattern": "\\s{5,}",
+        "content": "你是命名实体识别的专家。请从输入中提取与模式定义schema匹配的实体。如果不存在该类型的实体，请返回一个空列表。请以JSON字符串格式回应。\n class Word(BaseModel):\n    ..."
+      },
+      {
+        "index": 210,
+        "column": "output",
+        "issue": "连续三个以上特殊字符",
+        "pattern": "[^\\w\\s,.!?;:\\'\\\"()\\[\\]]{3,}",
+        "content": "```json\n[\n  {\n    \"describe\": \"形容传统婚姻结构的理想化状态，现代多指一夫一妻制的富贵安逸生活\",\n    \"cn_name\": \"齐人之福\",\n    \"en_name..."
+      }
+    ],
+    "excessive_length": [
+      {
+        "index": 4,
+        "total_length": 3069,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 520,
+        "output_length": 967
+      },
+      {
+        "index": 6,
+        "total_length": 2952,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 402,
+        "output_length": 968
+      },
+      {
+        "index": 7,
+        "total_length": 2328,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 400,
+        "output_length": 346
+      },
+      {
+        "index": 11,
+        "total_length": 2774,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 209,
+        "output_length": 983
+      },
+      {
+        "index": 40,
+        "total_length": 2588,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 155,
+        "output_length": 851
+      },
+      {
+        "index": 62,
+        "total_length": 2838,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 368,
+        "output_length": 888
+      },
+      {
+        "index": 65,
+        "total_length": 2466,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 420,
+        "output_length": 464
+      },
+      {
+        "index": 68,
+        "total_length": 2944,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 395,
+        "output_length": 967
+      },
+      {
+        "index": 69,
+        "total_length": 1549,
+        "max_allowed": 1536,
+        "instruction_length": 759,
+        "input_length": 291,
+        "output_length": 499
+      },
+      {
+        "index": 70,
+        "total_length": 2705,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 249,
+        "output_length": 874
+      },
+      {
+        "index": 83,
+        "total_length": 2933,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 404,
+        "output_length": 947
+      },
+      {
+        "index": 85,
+        "total_length": 1745,
+        "max_allowed": 1536,
+        "instruction_length": 721,
+        "input_length": 499,
+        "output_length": 525
+      },
+      {
+        "index": 86,
+        "total_length": 1699,
+        "max_allowed": 1536,
+        "instruction_length": 721,
+        "input_length": 445,
+        "output_length": 533
+      },
+      {
+        "index": 93,
+        "total_length": 2933,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 351,
+        "output_length": 1000
+      },
+      {
+        "index": 99,
+        "total_length": 3156,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 491,
+        "output_length": 1083
+      },
+      {
+        "index": 116,
+        "total_length": 2325,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 371,
+        "output_length": 372
+      },
+      {
+        "index": 120,
+        "total_length": 3008,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 461,
+        "output_length": 965
+      },
+      {
+        "index": 127,
+        "total_length": 2895,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 239,
+        "output_length": 1074
+      },
+      {
+        "index": 128,
+        "total_length": 2838,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 437,
+        "output_length": 819
+      },
+      {
+        "index": 129,
+        "total_length": 2589,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 140,
+        "output_length": 867
+      },
+      {
+        "index": 130,
+        "total_length": 2653,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 166,
+        "output_length": 905
+      },
+      {
+        "index": 133,
+        "total_length": 2812,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 284,
+        "output_length": 946
+      },
+      {
+        "index": 134,
+        "total_length": 2556,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 147,
+        "output_length": 827
+      },
+      {
+        "index": 135,
+        "total_length": 2918,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 367,
+        "output_length": 969
+      },
+      {
+        "index": 144,
+        "total_length": 2512,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 472,
+        "output_length": 458
+      },
+      {
+        "index": 165,
+        "total_length": 1630,
+        "max_allowed": 1536,
+        "instruction_length": 721,
+        "input_length": 429,
+        "output_length": 480
+      },
+      {
+        "index": 166,
+        "total_length": 1615,
+        "max_allowed": 1536,
+        "instruction_length": 759,
+        "input_length": 343,
+        "output_length": 513
+      },
+      {
+        "index": 174,
+        "total_length": 2769,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 187,
+        "output_length": 1000
+      },
+      {
+        "index": 184,
+        "total_length": 2588,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 160,
+        "output_length": 846
+      },
+      {
+        "index": 185,
+        "total_length": 2933,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 368,
+        "output_length": 983
+      },
+      {
+        "index": 189,
+        "total_length": 2605,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 181,
+        "output_length": 842
+      },
+      {
+        "index": 190,
+        "total_length": 2905,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 424,
+        "output_length": 899
+      },
+      {
+        "index": 194,
+        "total_length": 2628,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 506,
+        "output_length": 540
+      },
+      {
+        "index": 198,
+        "total_length": 2928,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 399,
+        "output_length": 947
+      },
+      {
+        "index": 209,
+        "total_length": 2643,
+        "max_allowed": 1536,
+        "instruction_length": 1582,
+        "input_length": 165,
+        "output_length": 896
+      }
+    ],
+    "duplicates": []
+  },
+  "清理后记录数": 211
+}

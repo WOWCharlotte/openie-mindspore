@@ -1,0 +1,8 @@
+mindspore==2.6.0
+modelscope
+jinja2
+git+https://gitee.com/mindspore-lab/mindnlp.git@0.4#egg=mindnlp
+pydantic
+gradio
+langchain
+langchain-deepseek
